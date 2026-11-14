@@ -5,8 +5,9 @@ auto-detect your lineup clips, and F8 again puts normal settings back.
 
 ## Install
 
-1. Click **Code → Download ZIP** on this page and unzip it.
-2. Copy the seven files from `cfg/` into
+1. Under **Releases** on the right of this page, open the latest one and
+   download **nadebook-cs2-config.zip**. Unzip it.
+2. Copy all seven `.cfg` files into
    `...\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\`
 3. Start an offline practice game, open the console (`~`) and run:
    ```
