@@ -30,7 +30,8 @@ Only works offline or on your own server: it turns on `sv_cheats`.
 F9–F11, J and H only work while recording mode is on.
 
 Recording mode turns on the grenade-preview picture-in-picture, infinite nades,
-$60k buy anywhere, a 60-minute round and no bots. Keep game audio in your
+$60k buy anywhere, a 60-minute round and no bots. It hides your money, chat and
+the rest of the HUD (the crosshair stays) so nothing covers the picture-in-picture. Keep game audio in your
 recording (OBS: Desktop Audio): NadeBook finds the pin pull, the jump and the
 detonation by sound.
 
