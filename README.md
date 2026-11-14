@@ -21,7 +21,7 @@ Only works offline or on your own server: it turns on `sv_cheats`.
 
 | Key | What it does |
 |---|---|
-| F7 | Help: leaves recording mode and lists these keys in chat |
+| F7 | Help: leaves recording mode and opens the console with these keys (`~` closes it) |
 | F8 | Recording mode on / off |
 | F9 | Noclip |
 | F10 | Restart the round (random spawn) |
