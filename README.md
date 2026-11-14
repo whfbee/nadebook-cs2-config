@@ -6,7 +6,7 @@ auto-detect your lineup clips, and F8 again puts normal settings back.
 ## Install
 
 1. Click **Code → Download ZIP** on this page and unzip it.
-2. Copy the six files from `cfg/` into
+2. Copy the seven files from `cfg/` into
    `...\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\`
 3. Start an offline practice game, open the console (`~`) and run:
    ```
@@ -20,6 +20,7 @@ Only works offline or on your own server: it turns on `sv_cheats`.
 
 | Key | What it does |
 |---|---|
+| F7 | Help: leaves recording mode and lists these keys in chat |
 | F8 | Recording mode on / off |
 | F9 | Noclip |
 | F10 | Restart the round (random spawn) |
@@ -27,13 +28,13 @@ Only works offline or on your own server: it turns on `sv_cheats`.
 | J | Clear every live smoke, fire and nade |
 | H | Clean view: no HUD, gun or crosshair (press again to bring them back) |
 
-F9–F11, J and H only work while recording mode is on.
+F9–F11, J and H only work while recording mode is on. F7 and F8 work any time.
 
 Recording mode turns on the grenade-preview picture-in-picture, infinite nades,
 $60k buy anywhere, a 60-minute round and no bots. It hides your money, chat and
-the rest of the HUD (the crosshair stays) so nothing covers the picture-in-picture. Keep game audio in your
-recording (OBS: Desktop Audio): NadeBook finds the pin pull, the jump and the
-detonation by sound.
+the rest of the HUD (the crosshair stays) so nothing covers the picture-in-picture.
+Keep game audio in your recording (OBS: Desktop Audio): NadeBook finds the pin
+pull, the jump and the detonation by sound.
 
 Don't use F11 for the throw clip: a re-throw has no pin pull or jump, so
 NadeBook can't detect it. Use it to film the detonation from where the nade lands.
