@@ -23,16 +23,19 @@ Only works offline or on your own server: it turns on `sv_cheats`.
 |---|---|
 | F7 | Help: leaves recording mode and opens the console with these keys (`~` closes it) |
 | F8 | Recording mode on / off |
+| F6 | Refill: gives you one of every grenade |
 | F9 | Noclip |
-| F10 | Restart the round (random spawn) |
+| F10 | New spawn (restarts the warmup) |
 | F11 | Clear live nades, then re-throw your last nade (for filming the detonation) |
 | J | Clear every live smoke, fire and nade |
 | H | Clean view: no HUD, gun or crosshair (press again to bring them back) |
 
-F9–F11, J and H only work while recording mode is on. F7 and F8 work any time.
+F6, F9–F11, J and H only work while recording mode is on. F7 and F8 work any time.
 
-Recording mode turns on the grenade-preview picture-in-picture, infinite nades,
-$60k buy anywhere, a 60-minute round and no bots. It hides your money, chat and
+Recording mode turns on the grenade-preview picture-in-picture, free nades
+(every spawn starts with one of each, and F6 refills them),
+$60k buy anywhere and no bots, and keeps the game in warmup with the timer
+paused, so there's no round timer. It hides your money, chat and
 the rest of the HUD (the crosshair stays) so nothing covers the picture-in-picture.
 Keep game audio in your recording: NadeBook finds the pin pull, the jump and
 the detonation by sound.
